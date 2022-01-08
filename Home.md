@@ -14,6 +14,6 @@
 
 ## Enlaces de interés
 * [Repositorio proyecto](https://github.com/Juanmagc99/decide.git)
-* Diario del equipo
+* [Diario del equipo](https://github.com/Juanmagc99/decide/wiki/Diario-del-equipo)
 * Documento del proyecto
 
