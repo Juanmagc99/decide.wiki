@@ -15,31 +15,21 @@ git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF
 ```
 
 ### Integración con otros equipos
-* [egc-veleta-g1](https://github.com/egc-veleta-g1/decide): elección del tipo de recuento a la hora de realizar el tally. El grupo 1 implementó varios tipos de recuento (por paridad, por rango de edad...), y para que pudieran utilizarse, se necesitaba que nuestro equipo implementará un formulario intermedio para que el usuario pudiera elegir el que deseaba.
-* [egc-veleta-g1](https://github.com/egc-veleta-g1/decide): se ha solicitado al grupo 1 que incluya en la página de inicio personalizada, un enlace al inicio de cabina creada por un miembro de nuestro equipo. De esta forma ya no solo es accesible por URL, por lo que se mejora la navegabilidad de la página.
-* [egc-veleta-g4](https://github.com/Juanmagc99/decide) (cancelada): se necesitaba un login personalizado para que un usuario (independientemente del login del administrador) pueda iniciar sesión y ver las votaciones que ya ha realizado y las que tiene sin realizar, mejorando la funcionalidad de interfaz de inicio de cabina. Sin embargo, el grupo 4 (encargado de la autenticación) ha decidido no realizar la integración, por lo que nos hemos visto obligados a usar el login de administrador, limitando la funcionalidad a superusuarios.
-* [egc-veleta-g1](https://github.com/egc-veleta-g1/decide): para realizar el recuento de las votaciones por orden de preferencia, es necesario implementar un algoritmo diferente al que ya existe. Esto se ha solicitado al grupo 1, que es el encargado del módulo de postprocesado, de forma que el proceso completo de esta funcionalidad pueda realizarse sin problema.
+No se ha podido realizar la integración con otros equipos debido a problemas con el driver psycopg2, que con django 2.0 con una base de datos Postgres da errores al hacer uso de usuarios.
 
 ## Resumen ejecutivo
-El grupo egc-veleta-g2 se encarga de los subsistemas de votaciones y cabina que a su vez está relacionado directamente con el subsistema de postprocesado, implementado por el grupo 1 ([egc-veleta-g1](https://github.com/egc-veleta-g1/decide))
+El grupo egc-veleta-g4 se encarga de los subsistemas de autenticación y censo. El subsistema de censo se ha abandonado mientras que el de autenticación ha continuado su desarrollo aunque con algunas limitaciones que no han permitido su despliegue en Heroku ni la integración continua con Github Actions.
 
 En el repositorio de este equipo se ha subido nuestro proyecto el cual pretende dar solución o añadir funcionalidad a:
-* 	Implementar votaciones dicotómicas con opción de elegir el tipo de respuesta junto a su interfaz.
-* 	Implementar votación por orden de preferencia.
-* 	Página que permita al usuario elegir entre los diferentes tipos de preguntas que se pueden crear.
-* 	Url configurable para las diferentes votaciones.
-* 	Interfaz de inicio de cabina.
-* 	Implementar encuestas rápidas.
-* 	Resetear votación.
+* 	Implementar login y logout
+* 	Implementar cambio de contraseña
+* 	Implementar registro con activación por correo
+* 	Implementar reseteo de contraseña por correo
 
-Para llevar a cabo cada implementación hemos usado sistema operativo de Ubuntu, entorno de desarrollo Visual Studio Code, para el despliegue Docker entre otros (Phython, Postgres,etc).Cada funcionalidad se ha testeado con pruebas unitarias y de vista (selenium).
+Para llevar a cabo cada implementación hemos usado sistema operativo de Ubuntu, entorno de desarrollo Visual Studio Code, para el despliegue Docker entre otros (Phython, Postgres,etc).Cada funcionalidad se ha testeado con pruebas unitarias.
  
-Cada issue descrita anteriormente ha sido creada dentro del proyecto con cuatro estados (To do, In progress, In review y Done)
-Para la gestión de las ramas y commits se han hecho usando unas plantillas en común, así como la elaboración de incidencias. 
-Las tareas o issues se han asignado individualmente, a excepción de la votación dicotómica que se asignó a una pareja.
-
-Por problemas con el equipo egc-veleta-g3 y egc-veleta-g4 no hemos podido realizar la integración dada la falta de comunicación y el impedimento de la no realización de su trabajo a tiempo.
-Dados los diversos problemas que hemos tenido, hemos decidido presentarnos como un equipo part con el grupo egc-veleta-g1, y no full como lo teníamos previsto al principio de la asignatura.
+Cada issue descrita anteriormente ha sido creada dentro del proyecto con tres estados (To do, In progress y Done)
+Para la gestión de las ramas y commits se han hecho usando unas plantillas en común, así como la elaboración de incidencias.
 
 
 
