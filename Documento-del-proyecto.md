@@ -1,19 +1,3 @@
-### Indicadores del proyecto
-| Miembro del equipo                                         |     Horas     |   Commits  |  LoC  |  Test  |  Issues  |      Incremento      |
-| ----------------------------------------------------       |    --------   |  --------  | ----- |  ----  |  ------  |   -----------------  |
-| [Barba Sigüenza, Jesús](https://github.com/Jesusjbs)       |     [1-10]    |     17     |  621  |    6   |     5    |   Implementación de la interfaz de inicio de cabina y encuestas rápidas. |
-| [Esqueen Saavedra, Lizseth](https://github.com/lizesqsaa)  |     [1-10]    |     18     |  445  |    6   |     2    |   Implementación de la votación con orden de preferencia. |
-| [Hernández Quesada, Fernando](https://github.com/ferherque)|     [1-10]    |     17     |  490  |    6   |     5    |   Implementación de la votación SI/NO (dicotómica), interfaz de votación SI/NO y reseteo de votaciones. |
-| [Ibañez Montero, Julia](https://github.com/julibamon)      |     [1-10]    |      5     |  231  |    2   |     0    |   Implementación de la URL personalizada para cada votación.  |
-| [Moguer Villalba, Manuel](https://github.com/manmogvil)    |     [1-10]    |     45     |  415  |    6   |     5    |   Implementación de la votación SI/NO (dicotómica) e interfaz de votación SI/NO. |
-|                          TOTAL                             |     [1-10]    |      x     |   x   |    x   |     x    |   Implementación de nuevos tipos de votación y cambios en la interfaz tanto en el módulo de votación como en el de cabina.
-
-Las horas de cada miembro se han estimado según el trabajo realizado en el propio proyecto y a las reuniones que se han tenido, ya que no se ha utilizado una herramienta específica para su medición. En cuanto a los incrementos, hay tareas que se han realizado por pares, por lo que aparecen en dos miembros.
-Para el recuento de commits y número de lineas de código, se usa el siguiente comando personalizado a partir de los datos que nos ofrece el comando git log:
-```
-git log --all --numstat --pretty="%H" --author="author" --since=1.year | awk 'NF==3 {plus+=$1; minus+=$2} NF==1 {total++} END {printf("lines added: +%d\nlines deleted: -%d\ntotal commits: %d\n", plus, minus, total)}'
-```
-
 ### Integración con otros equipos
 No se ha podido realizar la integración con otros equipos debido a problemas con el driver psycopg2, que con django 2.0 con una base de datos Postgres da errores al hacer uso de usuarios.
 
