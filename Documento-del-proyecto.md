@@ -1,3 +1,5 @@
+Para la realización de este documento, hemos tomado como plantilla el Documento del proyecto del grupo 2.
+
 ### Integración con otros equipos
 No se ha podido realizar la integración con otros equipos debido a problemas con el driver psycopg2, que con django 2.0 con una base de datos Postgres da errores al hacer uso de usuarios.
 
