@@ -1,13 +1,13 @@
 # decide-full-veleta-4
-* grupo 2
+* grupo 4
 * curso escolar: 2021/2022
 * Asignatura: Evolución y Gestión de la Configuración
 
 ## Miembros del equipo
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Francisco Javier de la Prada Prados](https://github.com/Galeon2098) | [1-10] |
-| [Daniel Rico Ostos](https://github.com/danricost) | [1-10] |
+| [Francisco Javier de la Prada Prados](https://github.com/Galeon2098) | 10 |
+| [Daniel Rico Ostos](https://github.com/danricost) | 10 |
 | [Juan Manuel García Criado](https://github.com/Juanmagc99) | Abandonó proyecto en M2 |
 | [Miguel Molina Rubio](https://github.com/ZeldaXD) | Abandonó proyecto en M2 |
 | [Fernando Miguel Hidalgo Aguilar](https://github.com/fernando-hidalgo) | Abandonó proyecto en M2 |
