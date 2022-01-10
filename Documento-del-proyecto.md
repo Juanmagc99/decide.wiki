@@ -32,7 +32,7 @@ Los usuarios podrán registrarse, hacer login y logout y reestablecer su contras
 Se han creado/modificado los ficheros de url, de modelos, de formularios, de vistas y de plantillas del módulo de autenticación.
 
 ### Visión global del proceso de desarrollo
-Desde que se desea implementar un cambio hasta que dicho cambio es integrado en producción se producen varias fases: `Creación, Desarrollo, Integración y revisión grupal o general`, estas fases dependen del repositorio en el que se encuentre en cada momento dicho cambio.
+Desde que se desea implementar un cambio hasta que dicho cambio es integrado en producción se producen varias fases: Creación, Desarrollo, Integración y revisión grupal o general, estas fases dependen del repositorio en el que se encuentre en cada momento dicho cambio.
 
 **Creación de solicitud de cambio**
 
@@ -46,29 +46,27 @@ Tras realizar el cambio y subirlo, se pondrá la issue en “Done” y comenzar�
 
 **Integración y revisión grupal**
 
-En esta fase se integra la rama creada para el cambio con la rama `develop`, ambas ramas pertenecientes al mismo repositorio. Antes los miembros de equipo se pondrán de acuerdo para que alguien la revise. Los revisores deberán comprobar en local que los cambios que se desean integrar son los adecuadas y que no generan conflictos con lo ya existente en el repositorio. Una vez realizada la revisión y aprobada dicha solicitud se unen las ramas a través de la opción de “merge”.
+En esta fase se integra la rama creada para el cambio con la rama develop, ambas ramas pertenecientes al mismo repositorio. Antes los miembros de equipo se pondrán de acuerdo para que alguien la revise. Los revisores deberán comprobar en local que los cambios que se desean integrar son los adecuadas y que no generan conflictos con lo ya existente en el repositorio. Una vez realizada la revisión y aprobada dicha solicitud se unen las ramas a través de la opción de “merge”.
 
 Para mergear develop en master antes tendrá que darse por finalizado el proyecto al completo.
 
 **Integración y revisión general**
 
-En esta fase, se desea llevar a cabo la integración del repositorio del subgrupo con el repositorio general, para ello se debe seguir las indicaciones que aparecen en la sección de la wiki [integración entre repositorios](https://github.com/egc-veleta/decide/wiki/integraci%C3%B3n-entre-repositorios). En esta sección se describe que la integración debe hacerse desde la rama master del repositorio del subgrupo con la rama [feature/11-IntegracionRepositorios](https://github.com/egc-veleta/decide/tree/feature/11-Integraci%C3%B3nRepositorios) esta rama es una rama intermedia creada para corregir sobre ella los conflictos que puedan existir y para eliminar/modificar los archivos de configuración de docker o Heroku, ya que el archivo `.gitignore` no los detecta y debemos hacerlo mano.
-
-Una vez está todo listo, se produce la integración de dicha rama anterior con la rama `develop`, ambas del repositorio general. Esta solicitud de integración necesita ser revisada por al menos cuatro miembros (comprobado de forma automática por GitHub). Los revisores deberán comprobar en local que los cambios que se desean integrar son los adecuadas y que no generan conflictos con lo ya existente en el repositorio, rechazándola en otro caso. 
-
-Finalmente, se produce la etapa final de integración y que da lugar a que el cambio esté en producción. Se lleva a cabo la integración de la rama `develop` con la rama `master`, ambas del repositorio general. Esta solicitud de integración necesita ser revisada por al menos seis miembros (comprobado de forma automática por GitHub). Los revisores deberán comprobar en local que los cambios que se desean integrar son los adecuadas y que no generan conflictos con lo ya existente en el repositorio, rechazándola en otro caso.
-
-**Corrección general (Opcional)**
-
-Esta fase puede darse o no, y ocurre cuando en un cambio que se encuentra en el repositorio general y que parecía estar correcto aparecen errores no deseados. Surgen dos posibilidades:
-* Quien detecta el error no es el desarrollador del cambio (lo más usual). En tal caso se crea una incidencia, comenzando de nuevo las fases de Creación, Desarrollo, Testeo e Integración y revisión grupal.
-* Quien detecta el error es el propio desarrollador del cambio. En tal caso no sería necesario la creación de una incidencia y se comenzaría de nuevo las fases de Desarrollo, Testeo e Integración y revisión grupal.
+Para realizar la integración del repositorio con el repositorio general, se seguirán las indicaciones que aparecen en la sección de la wiki [proceso de integración de los repositorios](https://github.com/egc-veleta/decide/wiki/integraci%C3%B3n-entre-repositorios).
 
 ### Entorno de desarrollo
 
 Se ha usado un sistema operativo Ubuntu, Python3 y un sistema de base de datos Postgres. También se ha desplegado el sistema en contenedores usando Docker y en máquinas virtuales usando Vagrant. Por último, se ha usado Heroku para desplegarlo en remoto y GitHub Actions para realizar la integración continua.
 
-Los pasos para configurar el sistema en local se encuentran en la [siguiente guía](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf)
+Los pasos para configurar el sistema en local se encuentran en la [siguiente guía](https://1984.lsi.us.es/wiki-egc/images/egc/8/8d/01-Decide-Install_2021.pdf), no obstante, a continuación mostraremos un resumen de estos pasos.
+
+Se seguirán los siguientes pasos configurar el entorno de desarrollo:
+1. Clonar el repositorio.
+2. Crear un entorno virtual en python.
+3. Instalar los requisitos del documento requirements.txt del repositorio clonado, de manera que se actualice el entorno virtual.
+4. Entrar en el usuario de Postgres y crear tanto una base de datos como un owner para esta.
+5. Configurar el documento local_settings.py para el despliegue en local con la base de datos creada anteriormente.
+6. Migrar y arrancar el proyecto.
 
 ### Ejercicio de propuesta de cambio
 
