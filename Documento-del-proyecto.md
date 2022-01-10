@@ -8,9 +8,9 @@
 No se ha podido realizar la integración con otros equipos debido a problemas con el driver psycopg2, que con django 2.0 con una base de datos Postgres da errores al hacer uso de usuarios.
 
 ## Resumen ejecutivo
-El grupo egc-veleta-g4 se encarga de los subsistemas de autenticación y censo. El subsistema de censo se ha abandonado mientras que el de autenticación ha continuado su desarrollo aunque con algunas limitaciones (antes mencionadas) que no han permitido su despliegue en Heroku ni la integración continua con Github Actions.
+El grupo egc-veleta-g4 abordará los subsistemas de autenticación y censo. El subsistema de censo se ha abandonado mientras que el de autenticación ha continuado su desarrollo aunque con algunas limitaciones (antes mencionadas) que no han permitido su despliegue en Heroku ni la integración continua con Github Actions.
 
-En el repositorio de este equipo se ha subido nuestro proyecto el cual pretende dar solución o añadir funcionalidad a:
+Se ha pretendido realizar las siguientes funcionalidades:
 * 	Implementar login y logout
 * 	Implementar cambio de contraseña
 * 	Implementar registro con activación por correo
