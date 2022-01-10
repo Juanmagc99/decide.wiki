@@ -32,7 +32,7 @@ Los usuarios podrán registrarse, hacer login y logout y reestablecer su contras
 Se han creado/modificado los ficheros de url, de modelos, de formularios, de vistas y de plantillas del módulo de autenticación.
 
 ### Visión global del proceso de desarrollo
-Desde que se desea implementar un cambio hasta que dicho cambio es integrado en producción se producen varias fases: Creación, Desarrollo, Integración y revisión grupal o general, estas fases dependen del repositorio en el que se encuentre en cada momento dicho cambio.
+Desde que se desea implementar un cambio hasta que dicho cambio es integrado en producción se producen varias fases: Creación, Desarrollo, Integración grupal y general.
 
 **Creación de solicitud de cambio**
 
@@ -44,13 +44,13 @@ Tanto si es para un cambio de código como si es para la documentación, se empe
 
 Tras realizar el cambio y subirlo, se pondrá la issue en “Done” y comenzará su revisión.
 
-**Integración y revisión grupal**
+**Integración grupal**
 
 En esta fase se integra la rama creada para el cambio con la rama develop, ambas ramas pertenecientes al mismo repositorio. Antes los miembros de equipo se pondrán de acuerdo para que alguien la revise. Los revisores deberán comprobar en local que los cambios que se desean integrar son los adecuadas y que no generan conflictos con lo ya existente en el repositorio. Una vez realizada la revisión y aprobada dicha solicitud se unen las ramas a través de la opción de “merge”.
 
 Para mergear develop en master antes tendrá que darse por finalizado el proyecto al completo.
 
-**Integración y revisión general**
+**Integración general**
 
 Para realizar la integración del repositorio con el repositorio general, se seguirán las indicaciones que aparecen en la sección de la wiki [proceso de integración de los repositorios](https://github.com/egc-veleta/decide/wiki/integraci%C3%B3n-entre-repositorios).
 
