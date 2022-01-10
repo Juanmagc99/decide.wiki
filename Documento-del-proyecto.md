@@ -1,7 +1,7 @@
 ### Indicadores del proyecto
 | Miembro del equipo                                         |     Horas     |   Commits  |  LoC  |  Test  |  Issues  |      Incremento      |
 | ----------------------------------------------------       |    --------   |  --------  | ----- |  ----  |  ------  |   -----------------  |
-| [de Prada Prados, Francisco](https://github.com/galeon2098)       |     62    |     5     |  212  |    0   |     10    |   Implementación de las validaciones y el css de los templates. |
+| [de la Prada Prados, Francisco](https://github.com/galeon2098)       |     62    |     5     |  212  |    0   |     10    |   Implementación de las validaciones y el css de los templates. |
 | [Rico Ostos, Daniel](https://github.com/danricost)  |     66    |     11     |  844  |    6   |     10    |   Implementación de registro, login, logout.
 
 ### Integración con otros equipos
